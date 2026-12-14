@@ -1,0 +1,18 @@
+[package]
+name = "ara480"
+version = "0.1.0"
+edition = "2021"
+description = "ARA 480 Teclado — teste de digitação local em português, sem rede e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara480"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara480"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
